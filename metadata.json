@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Poker Pro",
+  "description": "A Texas Hold'em poker game where you play against AI opponents and get real-time strategic advice from a Gemini-powered chatbot to analyze probabilities and guide your decisions.",
+  "requestFramePermissions": []
+}
